@@ -1,0 +1,27 @@
+# Secrets & credentials — NEVER commit these
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local trading state & logs
+paper_ledger.json
+live_orders_audit.json
+logs/
+*.log
+
+# Python & virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
